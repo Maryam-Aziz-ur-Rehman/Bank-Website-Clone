@@ -1,0 +1,83 @@
+body{
+    background-color: #17162b;
+    color: rgb(206, 192, 192);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    margin-left: 100px;
+}
+.heading1{
+    color: white;
+    font-size: 40px;
+    margin-top: 50px;
+}
+span{
+    color: rgb(58, 97, 240);
+}
+ul{
+    list-style: none;
+    display: flex;
+    margin-top: -60px;
+    margin-left: 250px;
+}
+li{
+    margin-left: 50px;
+    font-weight: bold;
+    cursor: pointer;
+}
+li:hover{
+    cursor: pointer;
+    color: white;
+}
+#join{
+    border: 1px solid white;
+    color: white;
+    padding: 19px 18px;
+    border-radius: 20px;
+    margin-left: 450px;
+    margin-top: -20px;
+}
+#join:hover{
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+.herosection{
+    margin-top: 150px;
+}
+.heading2{
+    font-size: 70px;
+    color: white;
+}
+.para1{
+    font-size: 20px;
+}
+button{
+    border: none;
+    background-color: rgb(58, 97, 240);
+    color: white;
+    font-weight: bold;
+    padding: 20px 25px;
+    border-radius: 20px;
+    margin-top: 40px;
+    font-size: 17px;
+}
+button:hover{
+    background-color: rgb(21, 66, 225);
+    cursor: pointer;
+}
+img{
+    width: 700px;
+    margin-left: 650px;
+    margin-top: -550px;
+}
+.footer{
+    margin-left: 320px;
+}
+.heading3{
+    font-size: 70px;
+}
+.para2{
+    font-size: 25px;
+    margin-left: 130px;
+}
